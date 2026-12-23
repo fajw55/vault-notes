@@ -30,7 +30,7 @@ problems/<slug>/
 ```
 
 - Create only the files that are needed. Write the README first.
-- README frontmatter: `tags`, `status` and `updated`. `status` is `active`, `paused` or `closed`.
+- README frontmatter: `tags`, `status` and `updated`. `status` is `new`, `active`, `paused` or `closed`. `new` means nobody has started the problem or looked at it yet. The first session that works on it sets `active`.
 - README sections, in this order: What, Decisions, Proposed not decided, Open questions, Files, Current state. Leave out a section with nothing in it.
 - A workstream is one piece of work with its own scope. Its files have no fixed format. How the work gets built goes there too: a new project or a branch, a worktree or not, the tracker, the code review.
 - A process guide may set strict formats for workstream files. Inside that process, its guide wins.

@@ -31,7 +31,7 @@ vault promote: <idea path>   turn an idea into a problem, or give it one
 - `vault problem:`, `vault idea:`, `vault workstream:` Read the README or idea file, the workstream files, and `handoff/current.md` when there is one. Say in a few lines where the work stands.
 - `vault note:` Read the note and wait for the task.
 - `vault archive:`, `vault store:` Follow "Archiving" in [[guides/vault-notes/Vault layout|Vault layout]].
-- `vault new problem:` Make a slug from the title. Create `problems/<slug>/README.md` with `status: active`.
+- `vault new problem:` Make a slug from the title. Create `problems/<slug>/README.md` with `status: new`.
 - `vault new idea:` Make a slug from the title. Create `ideas/<slug>.md` with `status: open`.
 - `vault capture:` Follow "Capture" in [[guides/vault-notes/Writing notes|Writing notes]].
 - `vault promote:` Follow "Ideas" in [[guides/vault-notes/Vault layout|Vault layout]]. Ask which of the two paths to take.

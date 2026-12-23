@@ -61,7 +61,7 @@ out=$(echo n | VAULT_NOTES_SOURCE="$src" bash "$v/guides/vault-notes/update.sh")
 echo "$out" | grep -q "Test change" || fail "4 changelog not shown"
 echo "$out" | grep -q "new rule" || fail "4 diff not shown"
 echo "$out" | grep -q "Nothing changed" || fail "4 'n' message"
-[ "$(cat "$v/guides/vault-notes/VERSION")" = 1.0.0 ] || fail "4 'n' changed VERSION"
+[ "$(cat "$v/guides/vault-notes/VERSION")" = "$(cat "$repo/vault/guides/vault-notes/VERSION")" ] || fail "4 'n' changed VERSION"
 
 echo y | VAULT_NOTES_SOURCE="$src" bash "$v/guides/vault-notes/update.sh" > /dev/null
 [ "$(cat "$v/guides/vault-notes/VERSION")" = 1.1.0 ] || fail "4 'y' didn't update VERSION"

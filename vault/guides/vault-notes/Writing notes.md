@@ -26,7 +26,7 @@
 When you notice a problem outside your current task, write a short note and go back to the task.
 
 - The problem exists: a new `analysis/<date>-<topic>.md` in its folder, and one line in its README.
-- It doesn't: a new `problems/<slug>/README.md` with `status: active`.
+- It doesn't: a new `problems/<slug>/README.md` with `status: new`.
 
 The user decides what happens next.
 
